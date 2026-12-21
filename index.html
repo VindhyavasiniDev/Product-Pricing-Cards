@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planify — Simple, transparent pricing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">P</span> planify</a>
+    <a class="top-link" href="#pricing">View plans <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> PRICING THAT MAKES SENSE</div>
+      <h1>One plan for every<br /><span>stage of your journey.</span></h1>
+      <p>Start small, dream big. Choose the plan that fits your goals<br class="desktop-break" /> and scale up whenever you're ready.</p>
+
+      <div class="billing-control" aria-label="Billing cycle">
+        <span id="monthlyLabel" class="billing-label active">Monthly</span>
+        <button id="billingToggle" class="toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to yearly billing">
+          <span class="toggle-knob"></span>
+        </button>
+        <span id="yearlyLabel" class="billing-label">Yearly <span class="save-pill">SAVE 20%</span></span>
+      </div>
+    </section>
+
+    <section class="pricing-grid" id="pricing" aria-label="Pricing plans">
+      <article class="price-card">
+        <div class="plan-icon starter-icon">✦</div>
+        <h2>Starter</h2>
+        <p class="plan-desc">Everything you need to get going.</p>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="0" data-yearly="0">0</span><span class="period">/ month</span></div>
+        <p class="billing-note">Free forever</p>
+        <a class="plan-button secondary-button" href="#get-started">Get started <span>→</span></a>
+        <div class="feature-heading">WHAT'S INCLUDED</div>
+        <ul class="features">
+          <li><span class="check">✓</span> 1 project workspace</li>
+          <li><span class="check">✓</span> Basic analytics</li>
+          <li><span class="check">✓</span> Community support</li>
+          <li class="muted-feature"><span>—</span> Team collaboration</li>
+          <li class="muted-feature"><span>—</span> Advanced reports</li>
+        </ul>
+      </article>
+
+      <article class="price-card popular-card">
+        <div class="ribbon">MOST POPULAR</div>
+        <div class="plan-icon pro-icon">✧</div>
+        <h2>Pro</h2>
+        <p class="plan-desc">For makers ready to do more.</p>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="19" data-yearly="15">19</span><span class="period">/ month</span></div>
+        <p class="billing-note" id="proNote">Billed monthly</p>
+        <a class="plan-button primary-button" href="#get-started">Start 14-day trial <span>→</span></a>
+        <div class="feature-heading">EVERYTHING IN STARTER, PLUS</div>
+        <ul class="features">
+          <li><span class="check">✓</span> Unlimited projects</li>
+          <li><span class="check">✓</span> Advanced analytics</li>
+          <li><span class="check">✓</span> Priority support</li>
+          <li><span class="check">✓</span> Team collaboration</li>
+          <li><span class="check">✓</span> Advanced reports</li>
+        </ul>
+      </article>
+
+      <article class="price-card">
+        <div class="plan-icon team-icon">◈</div>
+        <h2>Team</h2>
+        <p class="plan-desc">Powerful tools for growing teams.</p>
+        <div class="price"><span class="currency">$</span><span class="amount" data-monthly="49" data-yearly="39">49</span><span class="period">/ month</span></div>
+        <p class="billing-note" id="teamNote">Billed monthly</p>
+        <a class="plan-button secondary-button" href="#get-started">Talk to our team <span>→</span></a>
+        <div class="feature-heading">EVERYTHING IN PRO, PLUS</div>
+        <ul class="features">
+          <li><span class="check">✓</span> 10 team seats included</li>
+          <li><span class="check">✓</span> Shared workspaces</li>
+          <li><span class="check">✓</span> Dedicated support</li>
+          <li><span class="check">✓</span> Custom integrations</li>
+          <li><span class="check">✓</span> Team permissions</li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="trust-line"><span>✳</span> No hidden fees. Cancel anytime. <span class="trust-divider">·</span> Trusted by 12,000+ teams</p>
+  </main>
+
+  <footer><span>© 2026 Planify</span><span>Built for your next big thing.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
